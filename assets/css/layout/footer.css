@@ -1,0 +1,74 @@
+/* ==========================================================================
+   Site Footer & Mobile Sticky Action Bar
+   ========================================================================== */
+.site-footer {
+  background: var(--color-deep);
+  color: var(--color-text-light);
+  padding: 64px 0 24px;
+}
+
+.footgrid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr 1.15fr;
+  gap: 36px;
+}
+
+.footer-desc {
+  margin-top: var(--space-4);
+  color: var(--color-text-light-muted);
+  font-size: var(--font-size-sm);
+  line-height: 1.95;
+  max-width: 340px;
+}
+
+.footer-heading {
+  color: var(--color-white);
+  font-size: var(--font-size-base);
+  font-weight: 700;
+  margin-bottom: var(--space-4);
+}
+
+.flinks {
+  display: grid;
+  gap: 10px;
+}
+
+.flinks a,
+.flinks span {
+  color: var(--color-text-light-muted);
+  font-size: var(--font-size-sm);
+  line-height: 1.75;
+  transition: color 0.2s ease;
+}
+
+.flinks a:hover {
+  color: var(--color-rose-light);
+}
+
+.site-footer .bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  margin-top: 44px;
+  padding-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-4);
+  font-size: var(--font-size-xs);
+  color: var(--color-text-light-muted);
+}
+
+.footer-legal {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.footer-legal a:hover {
+  color: var(--color-white);
+  text-decoration: underline;
+}
+
+/* Mobile Fixed Bottom Bar */
+.mobilebar {
+  display: none;
+}

@@ -1,0 +1,306 @@
+/* ==========================================================================
+   Inner Pages — Unified Quiet Confidence Visual Identity
+   ========================================================================== */
+.pagehero {
+  position: relative;
+  overflow: hidden;
+  padding: 58px 0 62px;
+  background:
+    radial-gradient(ellipse at 15% 20%, rgba(71, 107, 93, 0.55) 0, transparent 42%),
+    linear-gradient(125deg, #203A34 0%, #29483F 58%, #1D352F 100%);
+  color: var(--color-white);
+}
+
+.pagehero::after {
+  content: "";
+  position: absolute;
+  width: 420px;
+  height: 420px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  left: -160px;
+  top: -190px;
+  pointer-events: none;
+}
+
+.pagehero .container {
+  position: relative;
+  z-index: 1;
+}
+
+.pagehero h1 {
+  color: var(--color-white);
+  font-size: clamp(1.875rem, 3.6vw, 2.75rem);
+  margin-bottom: var(--space-3);
+}
+
+.pagehero .lead {
+  color: var(--color-text-light-muted);
+  margin-bottom: 0;
+}
+
+/* Breadcrumb Navigation */
+.crumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  font-size: var(--font-size-xs);
+  color: var(--color-text-light-muted);
+  margin-bottom: var(--space-4);
+}
+
+.crumb a {
+  color: var(--color-rose-light);
+  font-weight: 500;
+}
+
+.crumb a:hover {
+  text-decoration: underline;
+}
+
+.crumb-sep {
+  opacity: 0.5;
+}
+
+/* About Portrait */
+.portrait-frame {
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+  background: var(--color-cream);
+  position: relative;
+}
+
+.portrait-frame img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 560 / 620;
+  object-fit: cover;
+  object-position: center top;
+}
+
+/* Article & Sidebar */
+.article-cover {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  margin-bottom: var(--space-5);
+  box-shadow: var(--shadow-sm);
+}
+
+.article-cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.side {
+  background: var(--color-cream);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  position: sticky;
+  top: calc(var(--header-height) + 20px);
+}
+
+.side-links {
+  display: grid;
+  margin-bottom: var(--space-5);
+}
+
+.side-links a {
+  display: block;
+  padding-block: 11px;
+  border-bottom: 1px solid var(--color-border);
+  font-size: var(--font-size-sm);
+  font-weight: 500;
+  color: var(--color-primary-dark);
+  transition: color 0.2s ease, padding-right 0.2s ease;
+}
+
+.side-links a:hover {
+  color: var(--color-primary);
+  padding-right: 4px;
+}
+
+/* Contact Map Box */
+.map-card {
+  margin-top: var(--space-5);
+  background: var(--color-cream);
+}
+
+.map-placeholder {
+  height: 190px;
+  border-radius: var(--radius-md);
+  background: linear-gradient(135deg, #DCE6DF, #EFE5DA);
+  border: 1px dashed var(--color-sage);
+  display: grid;
+  place-items: center;
+  text-align: center;
+  padding: var(--space-4);
+  color: var(--color-primary-dark);
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+}
+
+.contact-list {
+  display: grid;
+  gap: 12px;
+  margin-top: var(--space-3);
+}
+
+.contact-item {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  font-size: var(--font-size-md);
+  color: var(--color-text-body);
+}
+
+.contact-item a {
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+.contact-item a:hover {
+  text-decoration: underline;
+}
+
+/* Cart Items Table/List */
+.cart-items {
+  display: grid;
+  gap: 14px;
+  margin-bottom: var(--space-5);
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-4);
+  padding: 16px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-cream-soft);
+}
+
+.cart-item-info h3 {
+  font-size: var(--font-size-base);
+  margin-bottom: 4px;
+}
+
+.cart-item-info p {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted);
+  margin: 0;
+}
+
+.cart-item-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.qty-btn {
+  width: 34px;
+  height: 34px;
+  border-radius: 9px;
+  border: 1px solid var(--color-border-strong);
+  background: var(--color-white);
+  font-weight: 700;
+  display: grid;
+  place-items: center;
+}
+
+.qty-btn:hover {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.remove-btn {
+  border: 0;
+  background: transparent;
+  color: var(--color-error);
+  font-size: var(--font-size-xs);
+  font-weight: 600;
+  padding: 6px 10px;
+  border-radius: 8px;
+}
+
+.remove-btn:hover {
+  background: var(--color-error-bg);
+}
+
+.auth-footer-note {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted);
+  margin-top: var(--space-4);
+  margin-bottom: 0;
+}
+
+.auth-links-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: var(--space-3);
+}
+
+.text-action-btn {
+  border: 0;
+  background: transparent;
+  padding: 0;
+  font-size: var(--font-size-sm);
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+.text-action-btn:hover {
+  text-decoration: underline;
+}
+
+/* Quiz Result Box */
+.quiz-result-card {
+  text-align: right;
+  padding: 8px 4px;
+}
+
+.quiz-score-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--color-sage-light);
+  color: var(--color-primary-dark);
+  padding: 8px 16px;
+  border-radius: var(--radius-pill);
+  font-weight: 700;
+  font-size: var(--font-size-base);
+  margin-bottom: var(--space-4);
+}
+
+.quiz-recommendations {
+  margin-top: var(--space-5);
+  padding: 20px;
+  border-radius: var(--radius-md);
+  background: var(--color-cream);
+  border: 1px solid var(--color-border);
+}
+
+.quiz-recommendations ul {
+  margin: 10px 0 0;
+  padding-right: 20px;
+  display: grid;
+  gap: 8px;
+}
+
+.quiz-recommendations a {
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+.quiz-recommendations a:hover {
+  text-decoration: underline;
+}

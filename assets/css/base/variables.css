@@ -1,0 +1,77 @@
+/* ==========================================================================
+   Design Tokens — Quiet Confidence Design System
+   Matched to Psychology Theme Architecture (psychology-theme/assets/css/base/variables.css)
+   ========================================================================== */
+:root {
+  /* Brand Palette */
+  --color-primary: #315C55;
+  --color-primary-hover: #254842;
+  --color-primary-dark: #263B36;
+  --color-deep: #203A34;
+  --color-deep-alt: #172E29;
+  --color-sage: #A8B9A5;
+  --color-sage-light: #DDE6DF;
+  --color-cream: #F6F3ED;
+  --color-cream-soft: #FAF9F6;
+  --color-white: #FFFFFF;
+  --color-beige: #E7DCD0;
+  --color-rose: #8B655A;
+  --color-rose-light: #E3C9B9;
+  --color-gray-warm: #DEDCD5;
+
+  /* Text & Surfaces (WCAG AA Contrast) */
+  --color-text: #263B36;
+  --color-text-body: #3E4F48;
+  --color-text-muted: #52615B;
+  --color-text-light: #F1F6F3;
+  --color-text-light-muted: #D5E2DA;
+  --color-border: #E4E0D8;
+  --color-border-strong: #C8D6CA;
+  --color-error: #B43E3E;
+  --color-error-bg: #FDF2F2;
+  --color-success: #2A6F4B;
+
+  /* Typography */
+  --font-family-base: "Vazirmatn", "IRANSans", Tahoma, sans-serif;
+  --font-size-xs: 0.8125rem;   /* 13px */
+  --font-size-sm: 0.875rem;    /* 14px */
+  --font-size-md: 0.9375rem;   /* 15px */
+  --font-size-base: 1rem;      /* 16px */
+  --font-size-lg: 1.0625rem;   /* 17px */
+  --font-size-lead: 1.125rem;  /* 18px */
+  --font-size-h3: clamp(1.1875rem, 1.6vw, 1.375rem);
+  --font-size-h2: clamp(1.625rem, 3vw, 2.25rem);
+  --font-size-h1: clamp(2.125rem, 4.2vw, 3.25rem);
+
+  /* Layout & Spacing */
+  --container-max: 1220px;
+  --container-gutter: 24px;
+  --header-height: 82px;
+  --section-py: 84px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+
+  /* Radii & Shadows */
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
+  --radius-xl: 28px;
+  --radius-pill: 999px;
+  --shadow-sm: 0 8px 24px rgba(32, 58, 52, 0.06);
+  --shadow-md: 0 18px 48px rgba(32, 58, 52, 0.10);
+  --shadow-lg: 0 26px 68px rgba(32, 58, 52, 0.16);
+
+  /* Transitions & Z-Index */
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --z-header: 40;
+  --z-backdrop: 45;
+  --z-drawer: 50;
+  --z-mobilebar: 55;
+  --z-toast: 70;
+}
