@@ -142,6 +142,43 @@
     padding-bottom: 66px;
   }
 
+  .head {
+    gap: 10px;
+  }
+
+  .brand {
+    flex-shrink: 1;
+    min-width: 0;
+    gap: 8px;
+    font-size: 0.875rem;
+    line-height: 1.35;
+  }
+
+  .brand > span {
+    min-width: 0;
+  }
+
+  .brand small {
+    font-size: 0.72rem;
+    line-height: 1.45;
+  }
+
+  .brand-logo {
+    width: 38px;
+    height: 38px;
+    border-radius: 11px;
+  }
+
+  .header-actions {
+    gap: 6px;
+  }
+
+  .cart-btn,
+  .menu-toggle {
+    width: 38px;
+    height: 38px;
+  }
+
   .top .container {
     justify-content: center;
     text-align: center;
@@ -316,6 +353,19 @@
   .footgrid {
     grid-template-columns: 1fr;
     gap: 28px;
+  }
+
+  .brand {
+    font-size: 0.8125rem;
+  }
+
+  .brand small {
+    font-size: 0.67rem;
+  }
+
+  .brand-logo {
+    width: 34px;
+    height: 34px;
   }
 
   .hero-actions .btn,
